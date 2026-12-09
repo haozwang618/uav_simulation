@@ -1,0 +1,18 @@
+figure
+hold on
+plot(out.time_s, out.roll_deg, 'r--')
+%plot(out.time_s(1:201), out.p_dps(1:201), 'r--')
+%plot(out.time_s(1:201), out.beta_deg(1:201), 'g--')
+%plot(out.time_s, out.de_deg, 'r')
+plot(out.time_s, out.da_deg, 'b')
+%plot(out.time_s, out.beta_deg, 'r')
+%plot(out.time_s, out.yaw_deg, 'g--')
+%legend("Roll","Pitch", "Yaw")
+%legend("Roll", "Beta (Sideslip)")
+%legend("de (elevator)","Pitch")
+%legend("de (elevator)")
+%legend("Aileron")
+legend("Roll", "Aileron")
+xlabel('time(s)')
+%ylabel('(dps)')
+ylabel('deg')
